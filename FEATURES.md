@@ -138,7 +138,7 @@ graticule, wavelength→RGB. All preserved. Added:
   fitted centers cut the leave-one-out error 38% at 3 rows and 97% at 301.
 
 The FFT, wavelet and annealing functions existed in the `Wtx+SA` patch superset
-(`Docs/reference/`) but were never part of the shipped baseline. They are now
+(kept in the project's private archive, not in this repository) but were never part of the shipped baseline. They are now
 first-class, dependency-gated, tested, and controlled from the GUI.
 
 ## 8. Synthetic data
