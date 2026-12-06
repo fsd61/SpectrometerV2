@@ -276,8 +276,7 @@ software will be extended to read it and log it alongside the spectrum.
 SpectrometerV2 is built around **one platform-neutral
 scientific core**, with all OS- and camera-hardware specifics behind adapters.
 Linux, Windows, and Raspberry Pi are equal first-class platforms. See the
-engineering documents in `Docs/` for the governing Requirements,
-Architecture & Design, and Migration Plan.
+engineering documents in `Docs/` (Requirements and Architecture & Design).
 
 ## Acknowledgements
 

@@ -69,3 +69,6 @@ Thumbs.db
 # Publisher-copyrighted papers kept locally; linked from Docs/REFERENCES.md
 /Docs/cpam41-1988.pdf
 /Docs/nihms-1725221.pdf
+
+# Local archive of superseded documents and working material (never published)
+/Archive/
